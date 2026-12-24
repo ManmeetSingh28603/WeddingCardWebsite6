@@ -1,0 +1,6 @@
+.playwright-mcp/
+pics/
+details.txt
+REQUIRED_DETAILS.txt
+.DS_Store
+Thumbs.db

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#3b0a14">
+  <meta name="format-detection" content="telephone=no, address=no, email=no">
+  <title>Wedding Invitation</title>
+  <meta name="description" content="You are cordially invited to celebrate our wedding.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b0a14'/%3E%3Cpath d='M32 14 50 32 32 50 14 32Z' fill='%23f4d58a'/%3E%3C/svg%3E">
+
+  <!-- Preload key local fonts -->
+  <link rel="preload" href="./assets/fonts/2a65768255d6b625-s.p.3u4lli0-axodc.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/7ddd198311ba7843-s.p.3kq6k02b2ysv1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/02f8c82079ee3c71-s.p.0wv_63afy57i_.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Local offline Google Fonts & exact template styles -->
+  <link rel="stylesheet" href="./assets/google-fonts.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app" class="invitation-full-page">
+    <div id="invitation-root"></div>
+  </div>
+
+  <!-- Background audio (controlled by floating music button) -->
+  <audio id="bg-music" loop preload="metadata"></audio>
+
+  <!-- Rope pull intro overlay (rendered dynamically when enabled in card-data.js) -->
+  <div id="rope-gate-mount"></div>
+
+  <!-- Floating music & section navigation controls -->
+  <div id="floating-controls-mount"></div>
+
+  <!-- Lightbox modal mount -->
+  <div id="lightbox-mount"></div>
+
+  <script src="./card-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
