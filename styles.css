@@ -730,11 +730,14 @@ html, body {
 .cpc-wrap {
   position: relative;
   z-index: 5;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 18px;
-  padding: 56px 16px;
+  gap: 20px;
+  padding: 56px 12px;
 }
 .cpc-head {
   text-align: center;
@@ -742,22 +745,21 @@ html, body {
 }
 .cpc-head h2 {
   margin: 0;
-  font-size: 36px;
+  font-size: clamp(36px, 4vw, 46px);
   font-weight: 700;
   color: var(--cpc-o-heading);
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
 }
 .cpc-head p {
   margin: 4px 0 0;
-  font-size: 18px;
+  font-size: clamp(18px, 1.8vw, 22px);
   font-style: italic;
   opacity: 0.9;
   color: var(--cpc-o-subheading);
 }
 .flip-card {
-  --fc-w: 340px;
-  --fc-h: 481px;
-  --fc-radius: 14px;
+  --fc-w: 460px;
+  --fc-radius: 16px;
   --fc-bg: #fff4d6;
   --fc-ink: #4a1a14;
   --fc-shadow: #000;
@@ -768,9 +770,10 @@ html, body {
   --fc-sheen: 0;
   position: relative;
   display: inline-block;
-  width: var(--fc-w);
+  width: min(var(--fc-w), 100%);
   max-width: 100%;
-  height: var(--fc-h);
+  aspect-ratio: 2480 / 3508;
+  height: auto;
   border-radius: var(--fc-radius);
   outline: none;
   cursor: grab;
@@ -872,12 +875,12 @@ html, body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 7.5cqw 9cqw 7cqw;
+  padding: 6cqw 8cqw 5.5cqw;
   text-align: center;
   font-family: "Cormorant Garamond", serif;
 }
 .cpc-role {
-  font-size: 6.2cqw;
+  font-size: 6cqw;
   font-weight: 700;
   color: var(--cpc-i-role);
   letter-spacing: 0.4cqw;
@@ -886,17 +889,17 @@ html, body {
 }
 .cpc-role small {
   font-family: "Tiro Devanagari Hindi", serif;
-  font-size: 4.4cqw;
+  font-size: 4.3cqw;
   font-weight: 400;
   margin-left: 1.6cqw;
   color: var(--cpc-i-role-hindi);
 }
 .cpc-photo {
   position: relative;
-  margin-top: 3cqw;
-  width: 52cqw;
-  height: 62cqw;
-  border-radius: 26cqw 26cqw 3cqw 3cqw;
+  margin-top: 2.2cqw;
+  width: 58cqw;
+  height: 70cqw;
+  border-radius: 29cqw 29cqw 3cqw 3cqw;
   padding: 1.3cqw;
   background: linear-gradient(145deg, #fbe9a3, #c6932f 40%, #f6dd8a 65%, #8f6314);
   box-shadow: 0 2cqw 4cqw rgba(40, 6, 12, 0.55);
@@ -904,7 +907,7 @@ html, body {
 .cpc-photo > div {
   width: 100%;
   height: 100%;
-  border-radius: 24.7cqw 24.7cqw 2cqw 2cqw;
+  border-radius: 27.7cqw 27.7cqw 2cqw 2cqw;
   overflow: hidden;
   background: var(--cpc-i-initial-bg);
   display: flex;
@@ -931,38 +934,38 @@ html, body {
   font-weight: 400;
 }
 .cpc-name {
-  margin-top: 3.4cqw;
-  font-size: 8.6cqw;
+  margin-top: 2.4cqw;
+  font-size: 7.8cqw;
   font-weight: 700;
   line-height: 1.05;
   color: var(--cpc-i-name);
   text-shadow: 0 0.25cqw 0 rgba(255, 255, 255, 0.35);
 }
 .cpc-div {
-  width: 40cqw;
+  width: 34cqw;
   height: auto;
-  margin: 1.4cqw 0 1cqw;
+  margin: 1cqw 0 0.8cqw;
 }
 .cpc-label {
-  font-size: 3.5cqw;
+  font-size: 3.3cqw;
   font-style: italic;
   color: var(--cpc-i-label);
   line-height: 1.1;
 }
 .cpc-parents {
-  font-size: 4.5cqw;
+  font-size: 4.1cqw;
   font-weight: 700;
-  line-height: 1.18;
+  line-height: 1.16;
   margin-top: 0.5cqw;
   color: var(--cpc-i-parents);
 }
 .cpc-parents span { display: block; }
 .cpc-addr {
-  margin-top: 1.4cqw;
-  font-size: 3.8cqw;
+  margin-top: 1.2cqw;
+  font-size: 3.1cqw;
   line-height: 1.2;
   font-weight: 600;
-  max-width: 68cqw;
+  max-width: 82cqw;
   color: var(--cpc-i-address);
 }
 .cpc-addr::before {
@@ -1854,9 +1857,9 @@ html, body {
   transform: none;
 }
 .gallery-wrap {
-  z-index: 2;
-  max-width: 1040px;
-  padding: var(--top-space) clamp(1rem, 5vw, 3rem) clamp(4rem, 12vw, 8rem);
+  z-index: 4;
+  max-width: 1320px;
+  padding: var(--top-space) clamp(1rem, 4vw, 3rem) clamp(4rem, 12vw, 8rem);
   margin: 0 auto;
   position: relative;
 }
@@ -1905,15 +1908,15 @@ html, body {
   transform: translate(-50%, -50%) rotate(45deg);
 }
 .gallery-grid {
-  grid-template-columns: repeat(4, 1fr);
-  gap: clamp(1rem, 3vw, 2rem);
+  grid-template-columns: repeat(5, 1fr);
+  gap: clamp(0.75rem, 1.8vw, 1.6rem);
   margin: 0;
   padding: 0;
   list-style: none;
   display: grid;
 }
 @media (min-width: 761px) {
-  .gallery-item:nth-child(3n+2) { margin-top: 2.5rem; }
+  .gallery-item:nth-child(even) { margin-top: 2.2rem; }
 }
 .gallery-item { min-width: 0; }
 .gallery-frame {
