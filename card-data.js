@@ -92,7 +92,7 @@ window.CARD_DATA = {
   eventsSubheading: "Aap sabhi ko saadar amantran",
   events: [
     {
-      title: "Shubh Tilak",
+      title: "Tilak Ceremony",
       date: "Sunday, 24 January 2027",
       time: "7:00 AM",
       venue: "At Residence",
@@ -110,7 +110,7 @@ window.CARD_DATA = {
       mapUrl: "",
     },
     {
-      title: "Sangeet Ki Shaam",
+      title: "Sangeet",
       date: "Sunday, 24 January 2027",
       time: "",
       venue: "",
@@ -128,7 +128,7 @@ window.CARD_DATA = {
       mapUrl: "",
     },
     {
-      title: "Saat Phere",
+      title: "Wedding Ceremony",
       date: "Tuesday, 26 January 2027",
       time: "8:00 PM",
       venue: "MAPPLE PARADISE",
@@ -150,7 +150,7 @@ window.CARD_DATA = {
   // ---------- Save The Date & Scratch-to-Reveal Countdown ----------
   saveTheDateTitle: "Save The Date",
   saveTheDateSubtitle: "The Countdown to Forever",
-  // Counting down to Wedding Ceremony / Saat Phere (8:00 PM IST on 26 Jan 2027, per uploaded schedule).
+  // Counting down to Wedding Ceremony (8:00 PM IST on 26 Jan 2027, per uploaded schedule).
   targetDateISO: "2027-01-26T20:00:00+05:30",
   scratchLabel: "Scratch",
   scratchHint: "Scratch to reveal",
